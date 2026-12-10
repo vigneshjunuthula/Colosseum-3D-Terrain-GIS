@@ -1,4 +1,4 @@
-# 3D Terrain & Topographic Elevation Analysis: Colosseum & Palatine Hill (Rome, Italy) 🏛️🗺️
+# 3D Terrain & Topographic Elevation Analysis: Colosseum & Palatine Hill (Rome, Italy) 
 
 ## Project Overview
 This project presents a 3D topographic and digital elevation model (DEM) analysis of the **Colosseum, Palatine Hill, and Roman Forum** in the historic core of Rome, Italy. Developed in **QGIS** using open-source European Space Agency (**ESA Copernicus**) elevation data and high-resolution satellite imagery, this study demonstrates how non-invasive geospatial remote sensing reveals the relationship between ancient urban planning and natural landscape morphology.
